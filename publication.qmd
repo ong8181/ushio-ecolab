@@ -51,12 +51,15 @@ Handbook of Sustainable Management of Biodiversity: Strategies for Thriving Plan
 </font>
 
 ## In press / early view
+Coming soon!
 <!-- Coming soon! -->
-1. Tahara M\*, Pou-Solà N, Seto K, Takayama Y, **Ushio M**, Kuwahara VS, Toda T, Shimode S, Kagami M\* (accepted)  
-Hidden parasites in diatom blooms: High infection rates of _Leptocylindrus danicus_ by the oomycete _Miracula nipponica_. _Mycological Progress_  
-
+  
+  
 
 ## 2026
+1. Tahara M\*, Pou-Solà N, Seto K, Takayama Y, **Ushio M**, Kuwahara VS, Toda T, Shimode S, Kagami M\* (2026)  
+Hidden parasites in diatom blooms: High infection rates of _Leptocylindrus danicus_ by the oomycete _Miracula nipponica_. [_Mycological Progress_ 25:76](https://doi.org/10.1007/s11557-026-02191-7)  
+
 1. Jiang Q, **Ushio M**, Kagami M, Tanaka A, Ysui-Tamura S, Hashihama F, Umezawa Y, Tachibana A, Katano T\* (2026)  
 Exploring phytoplankton community dynamics and their interactions with zooplankton: Insights from a four-year DNA metabarcoding study. [_Regional Studies in Marine Science_ 103:105577](https://doi.org/10.1016/j.rsma.2026.105577)  
 
